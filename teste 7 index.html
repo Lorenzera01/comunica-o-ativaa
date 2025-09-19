@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comunicação Ativa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #34495e;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+
+    .noticia {
+      background: white;
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .noticia img {
+      display: block;
+      max-width: 250px;
+      margin: 10px auto;
+      border-radius: 5px;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .galeria img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 0 4px rgba(0,0,0,0.2);
+    }
+
+    .videos iframe {
+      width: 100%;
+      max-width: 500px;
+      height: 280px;
+      border-radius: 8px;
+      margin: 10px auto;
+      display: block;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Comunicação Ativa</h1>
+    <p>Notícias e atualizações da nossa escola</p>
+  </header>
+
+  <nav>
+    <a href="#noticias">Notícias</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#videos">Vídeos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="noticias">
+      <h2>Últimas Notícias</h2>
+
+      <div class="noticia">
+        <h3>Setembro Amarelo: Mês de Prevenção ao Suicídio</h3>
+        <p>Durante o mês de setembro, nossa escola abraçou a campanha do Setembro Amarelo, promovendo ações de conscientização sobre a saúde mental.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Yellow_ribbon.svg/320px-Yellow_ribbon.svg.png" alt="Símbolo Setembro Amarelo">
+        <p>O objetivo é mostrar que ninguém está sozinho e que buscar ajuda é um ato de coragem. Falar é a melhor solução!</p>
+      </div>
+
+      <div class="noticia">
+        <h3>A História da Nossa Escola</h3>
+        <p>Fundada há mais de 30 anos, nossa escola cresceu junto com a comunidade. Ao longo do tempo, formou gerações de alunos que se tornaram profissionais de destaque em diversas áreas.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Escola_estadual_em_Cariacica.jpg/320px-Escola_estadual_em_Cariacica.jpg" alt="Foto antiga da escola">
+      </div>
+
+      <div class="noticia">
+        <h3>Obras em Andamento</h3>
+        <p>Atualmente, a escola está passando por reformas para melhorar a infraestrutura. As obras incluem a construção de novas salas de aula e a reforma da quadra esportiva.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Escola_em_obra.jpg/320px-Escola_em_obra.jpg" alt="Obras na escola">
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2>Galeria de Fotos</h2>
+      <div class="galeria">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Students_in_classroom.jpg/320px-Students_in_classroom.jpg" alt="Alunos em sala de aula">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/School_library.jpg/320px-School_library.jpg" alt="Biblioteca escolar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Feira_ciencias_escola.jpg/320px-Feira_ciencias_escola.jpg" alt="Feira de ciências">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/School_sports_event.jpg/320px-School_sports_event.jpg" alt="Evento esportivo">
+      </div>
+    </section>
+
+    <section id="videos">
+      <h2>Vídeos de Entrevistas</h2>
+      <div class="videos">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/TXl9GI1p_Os" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre o Jornal</h2>
+      <p>O <strong>Comunicação Ativa</strong> é o jornal escolar feito pelos alunos da nossa escola. Aqui compartilhamos notícias, eventos, opiniões e muito mais.</p>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Envie sugestões ou matérias para o nosso email: <strong>comunicacaoativa@email.com</strong></p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Comunicação Ativa | Feito pelos alunos da Escola Exemplo</p>
+  </footer>
+
+</body>
+</html>
